@@ -1,0 +1,12 @@
+<svg preserveAspectRatio="xMidYMid meet" data-bbox="10 10 44 42" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.6" stroke="#071D51" viewBox="0 0 64 64" height="512" width="512" xmlns="http://www.w3.org/2000/svg" data-type="ugc" role="presentation" aria-hidden="true" aria-label="">
+    <g>
+        <path d="M32 10 12 20h40z" fill="none"></path>
+        <path d="M17 24v18" fill="none"></path>
+        <path d="M27 24v18" fill="none"></path>
+        <path d="M37 24v18" fill="none"></path>
+        <path d="M47 24v18" fill="none"></path>
+        <path d="M13 46h38" fill="none"></path>
+        <path d="M10 52h44" fill="none"></path>
+        <path d="M32 15v1" fill="none"></path>
+    </g>
+</svg>

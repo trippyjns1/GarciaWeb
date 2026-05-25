@@ -1,0 +1,244 @@
+/* Variables */
+:root {
+    --bg-light: #F5F5F3;
+    --bg-white: #FFF;
+    --bg-dark: #0D1B2A;
+    --tex-dark: #1A1A1A;
+    --text-mid: #555555;
+    --gold: #C9A84C;
+    --gold-border: rgba(201, 168, 76, 0.25);
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: var(--bg-white);
+    color: var(--tex-dark);
+}
+
+/* Header */
+header {
+    background: var(--bg-white);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.8);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.top-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 3.5rem;
+    height: 72px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.logo img {
+    height: 40px;
+    width: auto;
+    display: block;
+}
+
+.navbar ul {
+    display: flex;
+    align-items: center;
+    gap: 2.5rem;
+    list-style: none;
+}
+
+.navbar ul li a {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 400;
+    color: var(--tex-dark);
+    letter-spacing: 0.02em;
+    transition: color 0.2s;
+    position: relative;
+}
+
+.navbar ul li a::after {
+    content: '';
+    position: absolute;
+    bottom: -4px;
+    left: 0;
+    width: 0;
+    height: 1px;
+    background: var(--gold);
+    transition: width 0.2s;
+}
+
+.navbar ul li a:hover::after,
+.navbar ul li a.active::after {
+    width: 100%;
+}
+
+.navbar ul li a:hover {
+    color: var(--text-dark);
+}
+
+.navbar ul li a.active {
+    color: var(--text-dark);
+}
+
+.btn-consultar {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--bg-white) !important;
+    background: var(--gold) !important;
+    padding: 10px 24px;
+    text-decoration: none;
+    transition: background 0.2s;
+}
+
+.btn-consultar:hover {
+    background: #a87b05 !important;
+}
+
+
+/* Footer */
+footer {
+    background: var(--bg-white);
+    border-top: 1px solid rgba(0,0,0,0.08);
+    margin-top: auto;
+}
+
+.footer-wrap {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr;
+    gap: 4rem;
+    padding: 4rem 3.5rem;
+    max-width: 1400px;
+    margin: 0 auto;
+    border-bottom: 1px solid rgba(0,0,0,0.08);
+}
+
+.footer-logo {
+    height: 35px;
+    width: auto;
+    display: block;
+    margin-bottom: 1.2rem;
+    filter: brightness(0);
+}
+
+.footer-tagline {
+    font-size: 13px;
+    font-weight: 300;
+    color: var(--text-mid);
+    line-height: 1.8;
+    max-width: 280px;
+}
+
+.footer-nav {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+
+.footer-nav li a {
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 400;
+    color: var(--text-mid);
+    transition: color 0.2s;
+}
+
+.footer-nav li a:hover {
+    color: var(--gold);
+}
+
+.footer-right {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+
+.footer-right a {
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 400;
+    color: var(--text-mid);
+    transition: color 0.2s;
+}
+
+.footer-right a:hover {
+    color: var(--gold);
+}
+
+.footer-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1.2rem 3.5rem;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.footer-bottom p {
+    font-size: 11px;
+    font-weight: 300;
+    color: rgba(0,0,0,0.35);
+    letter-spacing: 0.04em;
+}
+
+.footer-bottom-links {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.footer-bottom-links a {
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: 400;
+    color: rgba(0,0,0,0.35);
+    transition: color 0.2s;
+}
+
+.footer-bottom-links a:hover {
+    color: var(--gold);
+}
+
+/* Mediaqueries */
+@media (max-width: 768px) {
+    .top-bar {
+        padding: 0 1.5rem;
+        height: 60px;
+    }
+
+    .navbar ul {
+        display: none;
+    }
+
+    .btn-consultar {
+        font-size: 11px;
+        padding: 8px 16px;
+    }
+}
+
+@media (max-width: 768px) {
+    .footer-wrap {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+        padding: 3rem 1.5rem;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+        padding: 1.2rem 1.5rem;
+    }
+}
